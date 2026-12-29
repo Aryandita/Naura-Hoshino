@@ -1,0 +1,53 @@
+name: Feature Request
+description: Suggest a new feature or improvement for Naura Hoshino.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make **Naura Hoshino** even better?
+        Share your suggestion clearly using the form below!
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kategori Fitur (Category)
+      description: Which area does your suggestion belong to?
+      options:
+        - AI Companion
+        - Adisha Survival RPG
+        - Economy & Arcade
+        - Music & Audio
+        - Server Governance & Setup
+        - Web Portal / Dashboard
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Masalah / Kebutuhan (Problem or Need)
+      description: What problem does this solve, or what gap did you notice?
+      placeholder: "Describe the need or friction point..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solusi Usulan (Proposed Solution)
+      description: Describe how you envision this feature working.
+      placeholder: "Describe commands, UI flow, or behavior you would like to see..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Dampak / Manfaat (Impact)
+      description: Who benefits from this feature and how does it improve the experience?
+      placeholder: "Optional details about community impact, examples, or references."
+    validations:
+      required: false

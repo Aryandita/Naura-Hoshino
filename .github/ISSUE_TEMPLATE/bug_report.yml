@@ -1,0 +1,74 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Naura Hoshino (Discord bot, Web Portal, or Dashboard).
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve **Naura Hoshino**!
+        Please **do not** include tokens, passwords, or private personal data in this form.
+        For security vulnerabilities, please use [Security Advisories](https://github.com/Aryandita/Naura-Hoshino/security/advisories) instead.
+
+  - type: input
+    id: command
+    attributes:
+      label: Command / Fitur
+      description: Which command, panel, or page experienced the issue? (e.g., /music play, /setup greetings, /commands)
+      placeholder: "/setup greetings"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Platform / Area
+      description: Where did the issue occur?
+      options:
+        - Discord Bot Command
+        - Web Portal (naurahoshino.cv)
+        - Web Dashboard (dash.naurahoshino.cv)
+        - 3D Map Adisha
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Langkah Reproduksi (Steps to Reproduce)
+      description: List the steps needed to reproduce the bug.
+      placeholder: |
+        1. Run command / select menu ...
+        2. Click button ...
+        3. Observe error ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Perilaku Diharapkan vs. Aktual (Expected vs. Actual Behavior)
+      description: Describe what you expected to happen and what actually happened.
+      placeholder: |
+        Expected: ...
+        Actual: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Bukti / Screenshot (Optional)
+      description: Paste screenshots, exact error messages, or relevant context.
+      placeholder: "Attach screenshots or paste visible error text here."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Konfirmasi Privasi
+      options:
+        - label: I confirm this report does not contain tokens, passwords, or sensitive personal data.
+          required: true
