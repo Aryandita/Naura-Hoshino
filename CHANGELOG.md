@@ -6,6 +6,11 @@ Public release notes for **Naura Hoshino**.
 
 ## [v2.17.3] - 2026-12-29
 
+### Improved
+- Introduced self-hosted 4-Mood Pillar Typography across the web portal/dashboard and all 52 Discord Canvas visual cards.
+- Fixed *The Hoshino Times* daily newspaper column alignment and *Now Playing* equalizer label spacing.
+- Refreshed bot avatar and **Naura Hoshino Camp** server emblem visual identity.
+
 ### Fixed
 - Fixed `/setup dashboard` and module settings persistence so AutoMod, Greetings, TempVoice, Tickets, AI Channel, and The Hoshino Times always sync accurately.
 - Synced `/setup ai` channel configuration with automatic AI chat responses.

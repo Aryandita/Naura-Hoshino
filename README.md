@@ -9,7 +9,7 @@
 [![Framework](https://img.shields.io/badge/discord.js-v14-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.js.org)
 [![License](https://img.shields.io/badge/License-ISC-8A2BE2?style=for-the-badge)](LICENSE)
 
-[Invite Naura](https://discord.com/oauth2/authorize?client_id=1483665745727721543&permissions=8&scope=bot%20applications.commands) · [Web Portal & 3D Map](https://naurahoshino.cv) · [Command Catalog](https://naurahoshino.cv/commands) · [Support Server](https://discord.gg/JmEAJcs78P) · [Top.gg](https://top.gg/bot/1483665745727721543)
+[Invite Naura](https://discord.com/oauth2/authorize?client_id=1483665745727721543&permissions=8&scope=bot%20applications.commands) · [Web Portal & 3D Map](https://naurahoshino.cv) · [Command Catalog](https://naurahoshino.cv/commands) · [Support Server](https://discord.gg/JmEAJcs78P) · [Top.gg](https://top.gg/bot/1483665745727721543) · [DiscordList.gg](https://discordlist.gg/bot/1483665745727721543)
 
 </div>
 
@@ -31,8 +31,8 @@ This repository is the **official public hub** for feature updates, public docum
 | **Adisha Survival RPG & Economy** | Closed-loop economy (`SC`, `PD`, `VB`, `MP`, `BA`), gathering, crafting, dual-branch cafes (Desa Sukamaju & Kota Pratama), 30-day login calendar, PvP Arcade, daily quests, achievements, and interactive 3D Adisha world map. |
 | **24/7 Music & Soundboard** | Multi-node Lavalink v4 audio cluster with automatic failover, filters, playlists, and Web Soundboard Studio. |
 | **Server Governance & AutoMod** | Anti-spam, phishing shield, softban scammer honeypot trap, private-thread or channel ticketing (`/setup ticket`), and audit logs. |
-| **TempVoice & Canvas Greetings** | Join-to-create temporary voice channels (`/setup tempvoice`) plus custom Canvas welcome and farewell banners (`/setup greetings`). |
-| **Interactive Web Portal** | Live dashboard, 3D Adisha map, public player profiles, and searchable command directory at [naurahoshino.cv](https://naurahoshino.cv). |
+| **TempVoice & Canvas Greetings** | Join-to-create temporary voice channels (`/setup tempvoice`) plus 52 crisp Discord Canvas visual cards (Welcome/Leave banners, *The Hoshino Times*, Survival RPG Profile, Now Playing, Leaderboard, Server Info) styled with 4-Mood typography. |
+| **Interactive Web Portal** | Live dual-theme dashboard with self-hosted 4-Mood Pillar Typography (`Fraunces`, `Cinzel`, `Syne`, `Bricolage Grotesque`), 3D Adisha map, public player profiles, and searchable command directory at [naurahoshino.cv](https://naurahoshino.cv). |
 
 ---
 
@@ -47,7 +47,7 @@ This repository is the **official public hub** for feature updates, public docum
 
 ## Ringkasan Bahasa Indonesia
 
-**Naura Hoshino** adalah bot Discord serba ada yang menggabungkan **AI Companion** yang ramah, **Survival RPG Dunia Adisha** (lengkap dengan peta 3D interaktif, ekonomi 5 mata uang, kafe dua cabang, arcade PvP, dan kalender login 30 hari), **Musik 24/7** multi-node, **TempVoice**, **Welcome/Leave Canvas**, serta **AutoMod & Tiket Bantuan**.
+**Naura Hoshino** adalah bot Discord serba ada yang menggabungkan **AI Companion** yang ramah, **Survival RPG Dunia Adisha** (lengkap dengan peta 3D interaktif, ekonomi 5 mata uang, kafe dua cabang, arcade PvP, dan kalender login 30 hari), **Musik 24/7** multi-node, **TempVoice**, **52 kartu visual Canvas** (*The Hoshino Times*, Welcome/Leave, Profil RPG, Now Playing, Server Info), **Web Dashboard dual-theme ber-tipografi 4-Mood self-hosted**, identitas visual v2 baru, serta **AutoMod & Tiket Bantuan**.
 
 Repositori ini merupakan pusat publik resmi untuk catatan rilis (`CHANGELOG.md`), pelaporan bug, usulan fitur baru, serta dokumen kebijakan layanan.
 
